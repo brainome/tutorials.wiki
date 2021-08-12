@@ -1,4 +1,4 @@
-1. Open google colab at [https://colab.research.google.com/notebooks/intro.ipynb]
+1. Open google colab at [https://colab.research.google.com/notebooks/intro.ipynb](https://colab.research.google.com/notebooks/intro.ipynb)
 1. Select File | Open notebook 
 1. Select GitHub tab
 1. Enter 'brainome' in the search bar
